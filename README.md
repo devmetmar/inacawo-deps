@@ -238,3 +238,11 @@ conda activate hindcast
 Must run from this directory so `./LO/lo_tools` resolves. Override
 `CONDA_BASE` before sourcing `env` if your prefix is not under
 `inacawo-deps/miniforge3` or `$HOME/opt/miniforge3`.
+
+## License
+
+Copyright © 2026 Badan Meteorologi, Klimatologi, dan Geofisika (BMKG).
+Proprietary. All rights reserved. See [LICENSE](LICENSE).
+
+LiveOcean under `LO/` keeps its own license in `LO/LICENSE`. Conda packages
+and COAWST/Intel libraries remain under their upstream licenses.

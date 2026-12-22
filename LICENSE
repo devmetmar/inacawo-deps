@@ -1,0 +1,33 @@
+Copyright (c) 2026 Badan Meteorologi, Klimatologi, dan Geofisika (BMKG)
+
+PROPRIETARY LICENSE
+
+This software, documentation, configuration, and related materials
+authored for InaCAWO (the "Work") are the exclusive property of
+Badan Meteorologi, Klimatologi, dan Geofisika (BMKG), Republic of
+Indonesia.
+
+All rights reserved. The Work is proprietary and is not licensed as
+open source.
+
+Unauthorized copying, modification, distribution, public display,
+sublicensing, or use of the Work, in whole or in part, is prohibited
+except as expressly authorized in writing by BMKG, or as required for
+authorized BMKG staff and contractors to operate InaCAWO systems.
+
+No patent, trademark, or other intellectual-property license is
+granted by implication or otherwise.
+
+Third-party components bundled or referenced in this repository
+remain the property of their respective owners and are governed by
+their own licenses. That includes, without limitation:
+
+- LiveOcean (`LO/`), which retains the license in `LO/LICENSE`
+- conda packages listed in `hindcast.yml`
+- prebuilt COAWST/Intel libraries installed under `$HOME/apps`
+
+Those third-party licenses are not replaced by this file.
+
+For permission requests, contact BMKG.
+
+SPDX-License-Identifier: LicenseRef-BMKG-Proprietary
